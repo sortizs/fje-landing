@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --font-display: "League Spartan", sans-serif;
+  --color-primary: #4668ff;
+  --color-primary-light: #5e86ff;
+  --color-secondary: #ff4668;
+  --color-secondary-light: #ff5e86;
+  --color-tertiary: #a855f7;
+  --color-tertiary-light: #c084fc;
+  --color-accent: #b3f5f7;
+  --color-accent-dark: #5be1e6;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8f4ff 100%);
+}
